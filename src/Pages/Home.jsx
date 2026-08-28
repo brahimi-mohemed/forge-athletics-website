@@ -5,8 +5,8 @@ import ContactCTA from "../Components/ContactCTA"
 
 import heroPic from "../assets/Images/home hero.webp"
 
-import membersIcon from "../assets/Icons/Members.svg"
-import timeIcon from "../assets/Icons/Time.svg"
+import membersIcon from "../assets/Icons/members.svg"
+import timeIcon from "../assets/Icons/time.svg"
 import classesIcon from "../assets/Icons/classes.svg" 
 import ratingIcon from "../assets/Icons/rating.svg"
 import quoteIcon from "../assets/Icons/Quote Symbol.svg"

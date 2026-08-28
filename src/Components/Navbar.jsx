@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from "react"
 
 import styles from "../Styles/Navbar.module.css"
 
-import brandLogo from "../assets/Images/Logo version2.webp"
-import menuLogo from "../Assets/Images/Logo version1.webp"
+import brandLogo from "../assets/Images/LogoVersion2.webp"
+import menuLogo from "../Assets/Images/LogoVersion1.webp"
 import menuBtn from "../assets/Icons/menu Btn.svg"
 import arrow from "../assets/Icons/nav arrow.svg"
 
