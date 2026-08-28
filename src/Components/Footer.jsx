@@ -3,9 +3,9 @@ import { Link }from "react-router-dom"
 import styles from "../Styles/Footer.module.css"
 
 import FooterLogo from "../assets/Images/LogoVersion2.webp"
-import facebookIcon from "../Assets/Icons/Facebook.svg"
-import instagramIcon from "../Assets/Icons/Instagram.svg"
-import tiktokIcon from "../Assets/Icons/Tiktok.svg"
+import facebookIcon from "../assets/Icons/Facebook.svg"
+import instagramIcon from "../assets/Icons/Instagram.svg"
+import tiktokIcon from "../assets/Icons/Tiktok.svg"
 
 function Footer(){
 
