@@ -10,6 +10,17 @@ https://forge-athletics-gym.vercel.app/
 
 ## Screenshots
 
+<img width="417.5" height="605.5" alt="tablet1" src="https://github.com/user-attachments/assets/7bbe8077-af8a-4a2e-99d9-b7f428c867a1" />
+<img width="417.5" height="605.5" alt="tablet2" src="https://github.com/user-attachments/assets/f6053655-be2f-42d6-81f5-fbe49ef0e333" />
+<img width="417.5" height="605.5" alt="tablet3" src="https://github.com/user-attachments/assets/daef0e61-3fd2-46e7-922b-c606aa480710" />
+
+<img width="302.25" height="656.25" alt="mobile3" src="https://github.com/user-attachments/assets/fc9cc4ef-7784-4ab0-8a6a-63fc10a02f0e" />
+<img width="302.25" height="656.25" alt="mobile2" src="https://github.com/user-attachments/assets/0e732c74-3598-42c5-bcc4-df6942d77473" />
+<img width="302.25" height="656.25" alt="mobile" src="https://github.com/user-attachments/assets/b70b4413-a8b5-4ff5-896a-dfb0dd5f3167" />
+
+<img width="640" height="475.5" alt="desktop" src="https://github.com/user-attachments/assets/c4810943-dcd1-4caf-af37-00aa07c056eb" />
+<img width="640" height="475.5" alt="desktop2" src="https://github.com/user-attachments/assets/9f196dc3-1eaf-4bb4-a1a4-66a8827bbe44" />
+<img width="640" height="475.5" alt="desktop3" src="https://github.com/user-attachments/assets/03dba343-6b42-4ac0-83ed-3450ca20e14f" />
 
 ## Features
 
@@ -172,7 +183,7 @@ Make sure you have Node.js and npm installed.
 Clone the repository:
 
 ```bash
-git clone (https://github.com/brahimi-mohemed/forge-athletics-website.git)
+git clone https://github.com/brahimi-mohemed/forge-athletics-website.git
 ```
 
 Navigate into the project:
