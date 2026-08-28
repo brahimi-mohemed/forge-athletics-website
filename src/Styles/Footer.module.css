@@ -1,0 +1,143 @@
+footer{
+  background-color: #000;
+  padding: 20px 0;
+}
+
+footer a {
+  text-decoration: none;
+  width: fit-content;
+}
+
+.footerInfo{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  height: 100%;
+  padding: 0 40px;
+  padding-bottom: 10px;
+}
+
+.footerSocials{
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.footerLogo{
+  width: 70%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.footerLogo:active{
+  opacity: 0.8;
+}
+.footerLogo img{
+  object-fit: cover;
+  width: 100%;
+}
+.footerSocialsIcons{
+  display: flex;
+  gap: 20px;
+}
+.footerSocialsIcons img{
+  width: 20px;
+  max-width: 4vw;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.footerSocialsIcons img:hover{
+  transform: translateY(-3px);
+  opacity: 0.8;
+}
+.footerSocialsIcons img:active{
+  transform: translateY(-1px);
+  opacity: 0.6;
+}
+
+.footerLocation{
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  padding: clamp(5px, 1.2vw, 20px) 20px;
+  gap: 10px;
+}
+footer h3{
+  color: var(--mainTxt);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(12px, 2vw, 20px);
+  margin-bottom: 20px;
+}
+.footerLocation h4{
+  color: var(--secondaryTxt);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(10px, 1.5vw, 16px);
+}
+.footerLocation p{
+  color: var(--mutedTxt);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(8px, 1.3vw, 14px);
+  line-height: 1.5em;
+}
+
+.footerPrograms{
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  padding: clamp(5px, 1.2vw, 20px) 20px;
+  gap: 10px;
+}
+.footerPrograms a,
+.footerLinks a{
+  color: var(--secondaryTxt);
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(8px, 1.5vw, 16px);
+  transition: 0.2s ease;
+}
+
+
+.footerPrograms a:hover,
+.footerLinks a:hover{
+  color: var(--primary-Color);
+  transform: translateX(4px);
+}
+.footerPrograms a:active,
+.footerLinks a:active{
+  color: var(--primary-Color-active);
+  transform: translateX(1px);
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  padding: clamp(5px, 1.2vw, 20px) 20px;
+  gap: 10px;
+}
+
+.footerRights {
+  color: var(--mutedTxt);
+  text-align: center;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: clamp(6px, 2.6vw, 14px);
+  font-family: Georgia;
+  border-top: 1px solid var(--mutedTxt);
+
+}
+
+@media (max-width: 700px){
+  
+  .footerInfo{
+    grid-template-columns: 1fr;
+    margin: auto;
+  }
+  .footerLogo{
+    width: 30%;
+  }
+}

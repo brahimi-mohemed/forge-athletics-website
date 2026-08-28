@@ -1,0 +1,140 @@
+.hero{
+    margin-top: 75px;
+    grid-template-columns: 1fr;
+    display: grid;
+}
+.hero img {
+    grid-area: 1 / 1;
+    width: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.heroContent{
+    grid-area: 1 / 1;
+    z-index: 10;
+    text-align: center;
+    align-content: center;
+}
+.heroContent h3{
+    color: var(--mainTxt);
+    margin-top: -15vw;
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(8px, 2.5vw, 28px);
+}
+.heroContent h1{
+    color: var(--mainTxt);
+    font-size: clamp(14px, 5vw, 50px);
+    font-family: verdana, sans-serif;
+    margin-bottom: clamp(5px, 2vw,25px);
+}
+.heroContent p{
+    color: var(--mainTxt);
+    margin-bottom: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: clamp(6px, 2vw, 32px);
+    width: 70%;
+    margin: auto;
+}
+
+.origin{
+    background-color: var(--section-Background2);
+    display: grid;
+    grid-template-columns: 50% 50%;
+    padding: clamp(10px, 8vw, 120px) 0;
+}
+.origin img{
+    width: 90%;
+    margin: auto;
+    object-fit: cover;
+}
+.originContent{
+    align-content: center;
+}
+.origin h3{
+    color: var(--mainTxt);
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(12px, 2.2vw, 28px);
+}
+.origin .sectionTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: clamp(16px, 3.5vw, 50px);
+}
+.origin p{
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--secondaryTxt);
+    width: 95%;
+    font-size: clamp(6px, 1.4vw, 16px);
+    line-height: 1.4em;
+    margin-bottom: 12px;
+}
+
+.present {
+    padding-top: clamp(10px, 8vw, 150px);
+    text-align: center;
+    background-color: var(--section-Background4);
+}
+.present h3{
+    color: var(--mainTxt);
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(12px, 2.2vw, 28px);
+}
+.present .sectionTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: clamp(16px, 3.5vw, 50px);
+}
+.present p{
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--secondaryTxt);
+    width: 70%;
+    margin: auto;
+    font-size: clamp(8px, 1.7vw, 16px);
+    line-height: 1.4em;
+    margin-bottom: clamp(10px, 8vw, 150px);
+}
+.presentStats{
+    height: clamp(20px, 6vw, 80px);
+    background-color: var(--primary-Color);
+    display: flex;
+    justify-content: space-evenly;
+}
+.presentStat{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: clamp(4px, 1.5vw, 20px);
+}
+.presentStat span{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+}
+.presentStat img{
+    height: 1.6em;
+}
+
+@media (max-width: 550px){
+    .hero{
+        margin-top: 50px;
+    }
+    .origin{
+        grid-template-columns: 1fr;
+    }
+    .origin img{
+        margin-top: 20px;
+        order: 1;
+        width: 80%;
+    }
+    .originContent{
+        width: 80%;
+        margin: auto;
+        text-align: center;
+    }
+
+}

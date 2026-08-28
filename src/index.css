@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 75px;
+  overflow-anchor: none;
+  
+}
+
+body{
+  background-color: var(--section-Background2);
+
+}
+
+:root{
+  --primary-Color : #FF5A1F;
+  --primary-Color-hover : #E94E16;
+  --primary-Color-active : #C94112;
+  --section-Background1 : #000000;
+  --section-Background2 : #161616;
+  --section-Background3 : #191C20;
+  --section-Background4 : #1F1F1F;
+  --mainTxt : #F5F5F5;
+  --secondaryTxt : #C2C2C2;
+  --mutedTxt : #A3A3A3;
+}
+
+
+

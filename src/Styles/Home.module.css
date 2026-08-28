@@ -1,0 +1,325 @@
+.hero{
+    margin-top: 75px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.heroContent{
+    grid-area: 1 / 1;
+    z-index: 10;
+    text-align: center;
+}
+.heroPic{
+    width: 100%;
+    max-height: calc(100vh - 75px);
+    grid-area: 1 / 1;
+    object-fit: cover;
+    z-index: 1;
+}
+.heroTitle{
+    color: var(--mainTxt);
+    font-size: clamp(20px, 7vw, 90px);
+    font-family: verdana, sans-serif;
+    margin-bottom: 15px;
+}
+.heroAddress{
+    color: var(--mainTxt);
+    margin-top: 12vw;
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(12px, 2.5vw, 40px);
+}
+.heroText{
+    color: var(--mainTxt);
+    margin-bottom: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: clamp(14px, 3vw, 46px);
+}
+
+.CTAbtn{
+    display: inline-block;
+    font-size: clamp(6px, 1.4vw, 18px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+    text-decoration: none;
+
+    border: none;
+    padding: 0.8em 2.2em;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+.CTAbtn:hover{
+    background-color: var(--primary-Color-hover);
+    transform: scale(105%);
+}
+.CTAbtn:active{
+    background-color: var(--primary-Color-active);
+    transform: scale(97%);
+}
+
+.stats{
+    height: clamp(20px, 6vw, 80px);
+    background-color: var(--primary-Color);
+    display: flex;
+    justify-content: space-evenly;
+}
+.statsValue{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: clamp(4px, 1.5vw, 20px);
+}
+.statsValue span{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+}
+.statsValue img{
+    height: 1.6em;
+}
+
+.services{
+    padding: clamp(10px, 8vw, 150px) 0;
+    background-color: var(--section-Background3);
+    text-align: center;
+}
+.heading{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(16px, 3.4vw, 46px);
+    margin-bottom: clamp(5px, 1vw, 20px);
+}
+.subheading{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(10px, 2vw, 26px);
+}
+.servicesGrid{
+    margin: clamp(20px, 8vw, 80px) auto;
+    display: flex;
+    gap: 15px;
+    width: 95%;
+    max-width: 1400px;
+    justify-content: center;
+}
+.serviceCard{
+    text-decoration: none;
+    display: grid;
+    grid-template-columns: 1fr;
+    cursor: pointer;
+    box-shadow: 2px 2px 15px hsla(0, 0%, 100%, 0.02);
+    transition: 0.2s ease;
+}
+.serviceCard:hover{
+    transform: translateY(-5px) scale(1.02);
+}
+.serviceCard:active{
+    transform: translateY(-2px) scale(0.98);
+}
+.serviceCard img{
+    width: 100%;
+    object-fit: cover;
+    grid-area: 1 / 1;
+    z-index: 1;
+    transition: 0.25s ease;
+}
+.serviceTitle{
+    grid-area: 1 / 1;
+    z-index: 10;
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(12px, 1.8vw, 24px);
+    font-weight: bold;
+    text-align: center;
+    align-self: center;
+}
+
+.values{
+    text-align: center;
+    padding: clamp(10px, 8vw, 150px) 0;
+    background-color: var(--section-Background2);
+}
+.values p{
+    color: var(--mainTxt);
+
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(8px, 1.2vw, 18px);
+    text-align: center;
+
+    margin: 0 auto;
+    margin-top: 15px;
+    max-width: 60%;
+}
+.valuesGrid{
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    
+    margin: clamp(20px, 8vw, 80px) auto;
+    margin-bottom: 0;
+    
+    width: 90%;
+    max-width: 1100px;
+}
+.valueCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-radius: 15px;
+    border: 2px solid var(--mainTxt);
+    padding: clamp(20px, 4vw, 60px) 5px;
+
+    box-shadow: 2px 2px 15px hsla(0, 0%, 100%, 0.02);
+    transition: 0.2s ease;
+}
+.valueCard img{
+    width: 20%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+.valueTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(12px, 1.8vw, 30px);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.valueCard p{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(6px, 1.2vw, 14px);
+    line-height: 1.4em;
+    text-align: center;
+    max-width: 90%;
+}
+
+.testimonials{
+    padding: clamp(10px, 8vw, 150px) 0;
+    text-align: center;
+    background-color: var(--section-Background4);
+}
+.testimonialsGrid{
+    display: flex;
+    justify-content: center; 
+    gap: 20px;
+    
+    margin: clamp(6px, 8vw, 80px) auto;
+    margin-bottom: 0;
+    
+    width: 90%;
+    max-width: 1300px;
+}
+.testimonialCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: clamp(10px, 2vw, 30px) 10px;
+    background-color: var(--mainTxt);
+}
+.testimonialCard img{
+    width: 10%;
+    object-fit: cover;
+    align-self: flex-start;
+    margin-bottom: 30px;
+}
+.testimonialCard p{
+    color: var(--section-Background1);
+    font-family: "verdana", sans-serif;
+    font-size: clamp(10px, 1.2vw, 16px);
+    text-align: start;
+    width: 95%;
+    line-height: 1.4em;
+}
+.testimonialCard h4{
+    color: var(--section-Background1);
+    font-family: verdana, sans-serif;
+    font-size: clamp(12px, 1.5vw, 18px);
+    font-weight: bold;
+    align-self: flex-start;
+    width: 95%;
+    margin-top: 15px;
+}
+
+.MembershipCTA{
+    display: grid;
+    grid-template-columns: 55% 45%;
+    background-color: var(--section-Background3);
+}
+.MembershipCTAContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+    padding: 0 40px;
+}
+.MembershipCTA img{
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 700px){
+    .servicesGrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding: 0 20px;
+        gap: 15px;
+    }
+
+    .valuesGrid{
+        flex-direction: column;
+        width: 50%;
+        gap: 30px;
+    }
+    .testimonialsGrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 550px){
+
+    .hero{
+        margin-top: 50px;
+    }
+
+    .servicesGrid{
+        grid-template-columns: 1fr;
+        width: 75%;
+        gap: 30px;
+    }
+
+    .testimonialsGrid{
+        grid-template-columns: 1fr;
+        width: 50%;
+    }
+
+    .MembershipCTA{
+        grid-template-columns: 1fr;
+    }
+
+    .MembershipCTA img{
+        grid-area: 1 / 1;
+        z-index: 1;
+        opacity: 0.6;
+    }
+
+    .MembershipCTAContent{
+        grid-area: 1 / 1;
+        z-index: 100;
+        background-color: hsla(0, 0%, 0%, 0.5);
+        width: fit-content;
+        padding: 0 15px;
+    }
+
+}

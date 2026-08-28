@@ -1,0 +1,129 @@
+.contactCTA{
+    display: grid;
+    grid-template-columns: 45% 55%;
+    padding: clamp(5px, 3.8vw, 60px) 0;
+    background-color: var(--section-Background2);
+}
+.contactCTAMap{
+    width: 85%;
+    max-width: 500px;
+    margin: auto;
+    background-color: gray;
+    aspect-ratio: 1 / 1;
+}
+.contactCTAContent{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    align-content: start;
+    text-align: start;
+    gap: clamp(5px, 1vw, 25px);
+    padding: clamp(5px, 2.5vw, 30px) 10px;
+}
+.heading{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(12px, 3.4vw, 46px);
+    margin-bottom: clamp(5px, 1vw, 20px);
+}
+.subheading{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(6px, 2vw, 26px);
+}
+.Info{
+    margin-top: clamp(5px, 1.2vw, 20px);
+    display :grid;
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+}
+.contactCTA a{
+    display: inline-block;
+    font-size: clamp(4px, 1.4vw, 18px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+    text-decoration: none;
+
+    border: none;
+    padding: 0.8em 2.2em;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+.contactCTA a:hover{
+    background-color: var(--primary-Color-hover);
+    transform: scale(105%);
+}
+.contactCTA a:active{
+    background-color: var(--primary-Color-active);
+    transform: scale(97%);
+}
+.gymContact{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.2vw;
+    border-right: 2px solid var(--primary-Color);
+    padding: clamp(5px, 1.2vw, 15px) 0;
+    padding-right: clamp(5px, 1vw, 10px)
+}
+.gymContact div{
+    display: flex;
+    align-items: center;
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    gap: 10px;
+}
+.gymContact div img{
+    width: clamp(10px, 2.2vw, 20px);
+    aspect-ratio: 1 / 1;
+}
+.gymContact div span{
+    color: var(--secondaryTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(6px, 1.2vw, 14px);
+}
+.gymHours{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+    max-width: 300px;
+}
+.gymHours h4{
+    color: var(--mainTxt);
+    font-size: clamp(8px, 1.6vw, 18px);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: bold;
+}
+.gymHours span{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: clamp(4px, 1.2vw, 16px);
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--secondaryTxt);
+}
+
+@media (max-width: 550px){
+    .contactCTA{
+        display: flex;
+        flex-direction: column;
+    }
+    .contactCTAContent{
+        width: 75%;
+        margin: auto;
+    }
+    .contactCTAMap{
+        order: 2;
+        margin-top: 10px;
+        width: 60%;
+    }
+    .gymHours{
+        gap: 5px;
+    }
+}

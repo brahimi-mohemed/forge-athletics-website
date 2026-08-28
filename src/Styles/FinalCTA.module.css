@@ -1,0 +1,62 @@
+.finalCTA{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.finalCTA img {
+    object-fit: cover;
+    width: 100%;
+    z-index: 1;
+    grid-area: 1 / 1 ;
+}
+.CTAContent{
+    z-index: 10;
+    grid-area: 1 / 1 ;
+    margin: auto;
+    text-align: center;
+}
+.CTAContent .primaryTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(8px, 3vw, 50px);
+    margin-bottom: clamp(2px, 2vw, 30px);
+}
+.CTAContent h2{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(6px, 1.7vw, 26px);
+    margin-bottom: clamp(8px, 2vw, 30px);
+}
+.CTAContent p {
+    color: var(--secondaryTxt);
+    font-family: 'Trebuchet MS', sans-serif;
+    width: 75%;
+    margin: auto;
+    font-size: clamp(4px, 1.5vw, 20px);
+    margin-bottom: clamp(4px, 1.8vw, 30px);
+}
+.CTAContent a {
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+
+    border: none;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 0.8em 2.2em;
+    
+    font-size: clamp(4px, 1.4vw, 22px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;    
+    
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.CTAContent a:hover{
+    transform: scale(105%);
+    background-color: var(--primary-Color-hover);
+}
+.CTAContent a:active{
+    transform: scale(97%);
+    background-color: var(--primary-Color-active);
+}

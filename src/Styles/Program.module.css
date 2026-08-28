@@ -1,0 +1,137 @@
+.hero {
+    margin-top: 75px;
+    background-color: var(--section-Background4);
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.hero img{
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.heroContent{
+    padding-left: 2.5vw;
+    align-content: center;
+}
+.heroContent h1{
+    color: var(--mainTxt);
+    font-size: clamp(16px, 3vw, 46px);
+    font-family: Verdana, sans-serif;
+    margin-bottom: clamp(5px, 2vw, 30px);
+}
+.heroContent p{
+    color: var(--mainTxt);
+    font-size: clamp(6px, 1.5vw, 20px);
+    max-width: 95%;
+    font-family: "Trebuchet MS", sans-serif;
+    margin-bottom: clamp(5px, 2.2vw, 40px);
+}
+.heroContent a{
+    display: inline-block;
+    font-size: clamp(6px, 1.4vw, 18px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+    text-decoration: none;
+
+    border: none;
+    padding: 0.8em 2.2em;
+    border-radius: 12px;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+.heroContent a:hover{
+    background-color: var(--primary-Color-hover);
+    transform: scale(105%);
+}
+.heroContent a:active{
+    background-color: var(--primary-Color-active);
+    transform: scale(97%);
+}
+
+.about{
+    padding: clamp(10px, 6vw, 120px) 2vw;
+    background-color: var(--section-Background3);
+    display: grid;
+    grid-template-columns: 45% 55%;
+}
+.aboutContent {
+    padding: 0 20px;
+    align-content: center;
+
+}
+.aboutContent .sectionTitle{
+    color: var(--mainTxt);
+    font-size: clamp(12px, 3vw, 40px);
+    font-family: Verdana, sans-serif;
+    margin-bottom: clamp(10px, 2vw, 30px);
+}
+.aboutContent p{
+    color: var(--secondaryTxt);
+    font-size: clamp(8px, 1.3vw, 20px);
+    line-height: 1.3;
+    font-family: "Trebuchet MS", sans-serif;
+    margin-bottom: 12px;
+}
+.aboutPoints{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-left: 2px solid var(--primary-Color);
+}
+.point {
+    padding: 20px 25px;
+}
+.point h4{
+    font-size: clamp(8px, 1.6vw, 20px);
+    font-family: Verdana, sans-serif;
+    color: var(--mainTxt);
+    margin-bottom: 8px;
+}
+.point p{
+    font-size: clamp(8px, 1.3vw, 16px);
+    font-family: 'Trebuchet MS', sans-serif;
+    color: var(--secondaryTxt);
+}
+
+
+@media (max-width :700px){
+    .hero{
+        margin-top: 50px;
+        grid-template-columns: 1fr;
+    }
+    .heroContent{
+        grid-area: 1 / 1;
+        z-index: 10;
+        text-align: center;
+        background-color: hsla(0, 0%, 0%, 0.6);
+    }
+    .heroContent p{
+        max-width: 70vw;
+        margin: auto;
+        margin-bottom: clamp(15px, 2.4vw, 40px);
+    }
+    .hero img{
+        grid-area: 1 / 1;
+        z-index: 1;
+    }
+    .about{
+        grid-template-columns: 1fr;
+    }
+    .aboutContent{
+        width: 80%;
+        margin: auto;
+        padding: 0;
+    }
+    .aboutPoints{
+        border: none;
+        border-top: 2px solid var(--primary-Color);
+        width: 90%;
+        margin: auto;
+    }
+    .point{
+        padding: 10px 12px;
+    }
+}

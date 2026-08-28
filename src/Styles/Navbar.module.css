@@ -1,0 +1,306 @@
+
+header{
+  z-index: 10000;
+  position: fixed;
+  top: 0;
+  height: 75px;
+  width: 100%;
+}
+nav{
+  background-color: var(--section-Background2);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  gap: clamp(8px, 2.5vw, 25px);
+  align-items: center;
+  justify-content: center;
+}
+.brand-logo{
+  width: 10vw;
+  margin-left: 20px;
+}
+
+.navLinks{
+  display: flex;
+  gap: clamp(8px, 2.5vw, 25px);
+  margin-left: auto;
+}
+
+.navLinks a{
+  height: 100%;
+  color: var(--mainTxt);
+  text-decoration: none;
+  align-content: center;
+  font-family: verdana, sans-serif;
+  font-size: clamp(10px, 1.2vw, 20px);
+  transition: 0.25s ease;
+}
+.navLinks a:hover {
+  color: var(--primary-Color);
+  text-decoration: underline;
+}
+.navLinks a:active{
+  opacity: 0.6;
+}
+.dropdown{
+  position: relative;
+  height: 100%;
+}
+.dropdownTrigger{
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--mainTxt);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-family: verdana, sans-serif;
+  font-size: clamp(10px, 1.2vw, 20px);
+}
+.dropdownTrigger:hover .dropdownLabel{
+  color: var(--primary-Color);
+  text-decoration: underline;
+}
+.dropdownTrigger .dropdownArrow{
+  height: 10px;
+  display: inline-block;
+  transform: rotate(180deg);
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+.dropdownTrigger[aria-expanded="true"] .dropdownArrow{
+  transform: rotate(0deg);
+}
+.dropdownMenu{
+  position: absolute;
+  top: calc(100% + 12px);
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  background: var(--section-Background2);
+  border-radius: 0 0 8px 8px ;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+.dropdownMenu.open{
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.dropdownMenu a{
+  height: auto;
+  padding: 18px 12px;
+  padding-right: 25px;
+  white-space: nowrap;
+}
+.dropdownMenu a:hover{
+  background: var(--section-Background4);
+  transform: scale(103%) translateX(2px);
+}
+
+.mobile-menu .mobilePrograms{
+  display: none;
+  background: transparent;
+  width: auto;
+}
+.CTA-btn{ 
+  color: var(--mainTxt);
+  background-color: var(--primary-Color);
+  box-shadow: 2px 2px 10px hsla(0, 0%, 50%, 0.1);
+  
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  
+  padding: 0.8em 2.2em;
+  margin-left: auto;
+  margin-right: 10px;
+  
+  font-size: clamp(6px, 1vw, 16px);
+  font-family: verdana, sans-serif;
+  font-weight: bold;
+
+  transition: 0.2s ease ;
+}
+.CTA-btn:hover{
+  background-color: var(--primary-Color-hover);
+  transform: scale(105%);
+}
+.CTA-btn:active{
+  background-color: var(--primary-Color-active);
+  transform: scale(97%);
+}
+
+.menu-btn{
+  background-color: transparent;
+  display: none;
+  color: var(--mainTxt);
+  border: none;
+  cursor: pointer;
+  height: 20px;
+  width: 20px;
+  margin-right: 15px;
+  transition: 0.2s ease;
+}
+
+.menu-btn:active {
+  opacity: 0.8;
+  transform: scale(0.98);
+}
+
+.mobile-menu{
+  position: fixed;
+  top: 0;
+  right: 0%;
+  transform: translateY(-100%);
+
+  background-color: var(--section-Background4);
+  opacity: 0;
+
+  height: 100dvh;
+  width: 100%;
+
+  display: none;
+  flex-direction: column;
+  gap: 20px;
+  
+  transition: 0.3s ease-in-out;
+}
+
+.mobile-menu.open{
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+.mobile-menu.open .CTA-btn{
+  margin: auto;
+  margin-bottom: 30px;
+  font-size: 12px;
+}
+
+.mobile-menu.open .menu-btn{
+  margin-top: 15px;
+}
+
+.mobile-menu div{
+  background-color: var(--section-Background2);
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.mobile-menu img {
+  margin: 20px;
+  height: 20vw
+
+}
+
+.mobile-menu a:not(:first-child) {
+  color: var(--mainTxt);
+  text-decoration: none;
+  font-family: verdana, sans-serif;
+  font-size: clamp(10px, 4vw, 20px);
+  transition: 0.2s ease;
+  margin-left: 25px;
+}
+
+.mobile-menu a:not(:first-child):active{
+  color: var(--primary-Color);
+  transform: translateX(4px);
+}
+.mobileProgramsTrigger{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+
+  width: calc(100% - 50px);
+  height: 19px;
+  cursor: pointer;
+  border: none;
+  
+  margin-left: 25px;
+  padding: 0;
+  
+  color: var(--mainTxt);
+  background: transparent;
+  
+  text-align: left;
+  font-family: verdana, sans-serif;
+  font-size: clamp(10px, 4vw, 20px);
+}
+.mobileProgramsTrigger img{
+  height: 10px;
+  transform: rotate(180deg);
+  transition: transform 0.2s ease;
+}
+.mobileProgramsTrigger[aria-expanded="true"] .mobileProgramsArrow{
+  transform: rotate(0deg);
+}
+.mobile-menu .mobileProgramsMenu{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-left: 50px;
+  background: transparent;
+  width: auto;
+  align-items: stretch;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: all 0.25s ease;
+}
+.mobile-menu .mobileProgramsMenu.open{
+  max-height: 300px;
+  opacity: 1;
+  margin-top: 14px;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.mobile-menu .mobileProgramsMenu a{
+  display: block;
+  color: var(--secondaryTxt);
+  text-decoration: none;
+  font-family: verdana, sans-serif;
+  margin-left: 0 !important;
+  font-size: clamp(9px, 3.4vw, 17px) !important;
+  transition: 0.2s ease;
+}
+.mobile-menu .mobileProgramsMenu a:hover,
+.mobile-menu .mobileProgramsMenu a:active{
+  color: var(--primary-Color);
+  transform: translateX(4px);
+}
+
+@media (max-width :550px){
+
+  header{
+    height: 50px;
+  }
+
+  .menu-btn{
+    display: inline-block;
+  }
+  
+  .navLinks{
+    display: none;
+  }
+  .mobile-menu{
+    display: flex;
+  }
+  .mobile-menu .mobilePrograms{
+    display: block;
+  }
+}

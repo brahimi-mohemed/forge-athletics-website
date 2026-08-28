@@ -1,0 +1,205 @@
+.hero{
+    margin-top: 75px;
+    grid-template-columns: 1fr;
+    display: grid;
+}
+.hero img {
+    grid-area: 1 / 1;
+    width: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.heroContent{
+    grid-area: 1 / 1;
+    z-index: 10;
+    text-align: center;
+    align-content: center;
+    background-color: hsla(0, 0%, 0%, 0.5);
+}
+.heroContent h3{
+    color: var(--mainTxt);
+    margin-top: -15vw;
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(8px, 2.5vw, 28px);
+}
+.heroContent h1{
+    color: var(--mainTxt);
+    font-size: clamp(14px, 5vw, 50px);
+    font-family: verdana, sans-serif;
+    margin-bottom: clamp(5px, 2vw,25px);
+}
+.heroContent p{
+    color: var(--mainTxt);
+    margin-bottom: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-size: clamp(6px, 1.8vw, 32px);
+    width: 70%;
+    margin: auto;
+}
+
+.team{
+    padding: clamp(10px, 6vw, 100px) 0;
+    background-color: var(--section-Background4);
+}
+.teamContent {
+    text-align: center;
+}
+.teamContent h3 {
+    color: var(--mainTxt);
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(8px, 2.2vw, 28px);
+}
+.teamContent .sectionTitle {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: clamp(8px, 2vw, 40px);
+    font-size: clamp(10px, 3vw, 50px);
+}
+.teamContent p {
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--mainTxt);
+    width: 70%;
+    max-width: 700px;
+    margin: auto;
+    font-size: clamp(4px, 1.7vw, 18px);
+    line-height: 1.4em;
+    margin-bottom: clamp(10px, 3.8vw, 80px);
+}
+.teamGrid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+    gap: 2.5vw;
+}
+.trainerCard{
+    background-color: hsl(0, 0%, 90%);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 5px 5px 20px 5px hsla(0, 0%, 40%, 0.1);
+}
+.trainerCard img{
+    width: 100%;
+    object-fit: cover;
+    margin-bottom: 12px;
+    transition: 0.25s ease;
+}
+.trainerCard img:hover{
+    transform: scale(103%);
+}
+.trainerName{
+    color: var(--section-Background1);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+    margin-left: 8px;
+    margin-bottom: 5px;
+    font-size: clamp(12px , 2.1vw, 26px);
+}
+.trainerRole{
+    color: var(--primary-Color);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(8px , 1.6vw, 20px);
+    font-weight: 600;
+    margin: 0 8px;
+    margin-bottom: 10px;
+}
+.trainerSpec{
+    color: var(--section-Background3);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(8px , 1.4vw, 18px);
+    line-height: 1.4em;
+    width: 92%;
+    margin: 0 auto;
+    margin-bottom: 8px;
+}
+
+.approach{
+    padding: clamp(10px, 6vw, 100px) 0;
+    background-color: var(--section-Background3);
+    text-align: center;
+}
+.approach h3{
+    color: var(--mainTxt);
+    margin-bottom: 5px;
+    font-family: Georgia, sans-serif;
+    font-size: clamp(8px, 2.2vw, 28px);
+}
+.approach .sectionTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: clamp(8px, 2vw, 40px);
+    font-size: clamp(10px, 3vw, 50px);
+}
+.approach p{
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--mainTxt);
+    width: 70%;
+    margin: auto;
+    font-size: clamp(4px, 1.7vw, 18px);
+    line-height: 1.4em;
+    margin-bottom: clamp(10px, 3.8vw, 80px);
+}
+.approachContainer{
+    display: flex;
+    width: 85%;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    gap: 1.5vw;
+    border: solid var(--mainTxt);
+    padding: clamp(20px , 5vw, 80px) 20px;
+    border-width: 2px 0;
+}
+.approachItem{
+    text-align: start;
+    padding-left:1vw;
+}
+.approachItem h4{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(10px , 2.5vw, 32px);
+    margin-bottom: clamp(6px, 2vw, 15px) ;
+}
+.approachItem p{
+    color: var(--secondaryTxt);
+    width: 100%;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(6px , 2.2vw, 22px);
+    margin: 0;
+}
+
+@media (max-width: 700px){
+    .hero{
+        margin-top: 50px;
+    }
+    .teamGrid{
+        grid-template-columns: 1fr 1fr;
+        width: 85%;
+        gap: 12px;
+    }
+    .trainerCard img {
+        margin-bottom: 5px;
+    }
+    .trainerName{
+        margin-bottom: 3px;
+    }
+    .trainerRole{
+        margin-bottom: 5px;
+    }
+
+    .approachContainer{
+        flex-direction: column;
+        width: 65%;
+        border: none;
+        padding: 0;
+        gap: 0;
+    }
+    .approachContainer div {
+        border-top: 2px solid var(--mainTxt);
+        padding: 20px 10px;
+    }
+}

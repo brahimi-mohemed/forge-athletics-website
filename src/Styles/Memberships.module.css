@@ -1,0 +1,574 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 75px;
+}
+
+
+.hero{
+    margin-top: 75px;
+    background-color: var(--section-Background3);
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.heroContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 clamp( 20px, 2.6vw, 100px);
+    padding-right: 10px;
+}
+.heroContent h3 {
+    color: var(--secondaryTxt);
+    font-size: clamp(10px, 1.7vw, 20px);
+    font-family: Georgia , sans-serif;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+.heroContent h1 {
+    color: var(--mainTxt);
+    font-size: clamp(16px, 3vw, 46px);
+    font-family: Verdana, sans-serif;
+    margin-bottom: 20px;
+}
+.heroContent h2 {
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: normal;
+    font-size: clamp(8px, 1.7vw, 26px);
+    max-width: 85%;
+}
+.hero img {
+    object-fit: cover;
+    width: 100%;
+}
+
+.plans{
+    padding: clamp(10px, 8vw, 150px) 0;
+    text-align: center;
+}
+.plans h3 {
+    font-family: Georgia, sans-serif;
+    color: var(--secondaryTxt);
+    font-size: clamp(10px, 1.5vw, 20px);
+    font-weight: normal;
+}
+.plans .sectionTitle {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: clamp(16px, 3.2vw, 50px);
+}
+.plans h2 {
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: normal;
+    font-size: clamp(8px, 1.7vw, 26px);
+    margin-bottom: 5px;
+    max-width: 850px;
+    margin: auto;
+    width: 70%;
+}
+.plansGrid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: clamp(600px, 80%, 1100px);
+    margin: auto;
+    margin-top: clamp(20px, 6vw, 60px);
+    gap: 2.5vw;
+}
+.plansGrid .plan {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--primary-Color);
+    background-color: var(--section-Background3);
+    border-radius: 20px;
+    padding: 20px 10px;
+    align-items: center;
+}
+.plan h4 {
+    color: var(--mainTxt);
+    font-size: clamp(14px, 1.7vw, 26px);
+    font-family: verdana, sans-serif;
+    font-weight: normal;
+    letter-spacing: 5%;
+    margin-bottom: 12px;
+}
+.plan .planPrice{
+    color: var(--mainTxt);
+    font-size: clamp(14px, 1.7vw, 26px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.plan .planDesc{
+    font-size: clamp(10px, 1.4vw, 20px);
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--secondaryTxt);
+    margin-bottom: 20px;
+    height: 3lh;
+    max-width: 300px;
+}
+.plan .planDetail{
+    color: var(--mutedTxt);
+    font-family: Georgia, sans-serif;
+    font-size: clamp(10px, 1.2vw, 18px);
+    margin-bottom: 8px;
+    width: 85%;
+    text-align: start;
+    align-self: flex-end;
+}
+.plan .planDetail:last-of-type{
+    margin-bottom: 25px;
+}
+.plan a{
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+
+    border: none;
+    border-radius: 15px;
+    padding: 0.8em 2.2em;
+    
+    font-size: clamp(8px, 1vw, 16px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;
+    
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.plan a:hover{
+    transform: scale(105%);
+    background-color: var(--primary-Color-hover);
+}
+.plan a:active{
+    transform: scale(97%);
+    background-color: var(--primary-Color-active);
+}
+
+.features{
+    background-color: var(--section-Background4);
+    text-align: center;
+    padding: clamp(10px, 8vw, 150px) 0;
+}
+.features h3 {
+    font-family: Georgia, sans-serif;
+    color: var(--secondaryTxt);
+    font-size: clamp(10px, 1.5vw, 20px);
+    font-weight: normal;
+}
+.features .sectionTitle {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(16px, 3.2vw, 50px);
+    margin-bottom: 20px;
+}
+.features h2 {
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: normal;
+    font-size: clamp(8px, 1.7vw, 26px);
+    width: 70%;
+    max-width: 850px;
+    margin: auto;
+    margin-bottom: 5px;
+}
+table {
+    margin:auto;
+    margin-top: 60px;
+    width: 80%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    border: 1px solid #252525;
+    border-radius: 16px;
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.15);
+}
+table td,
+table th{
+    padding: 20px 24px;
+    text-align: center;
+}
+table th:first-child {
+    text-align: left;
+}
+table thead th {
+    padding: 24px;
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(12px, 2vw, 16px);
+    font-weight: normal;
+}
+table thead th:not(:first-child) {
+    font-size: clamp(14px, 2.2vw, 18px);
+    font-weight: bold;
+}
+table tbody tr {
+    border-top: 1px solid var(--mutedTxt);
+    font-family: "Trebuchet MS", sans-serif;
+}
+table tbody tr td:nth-last-child(2) {
+    background: rgba(255, 90, 31, 0.06);
+}
+table tbody th {
+    font-size: clamp(10px, 2vw, 16px);
+    color: var(--mainTxt);
+}
+table tbody tr .included{
+    font-size: clamp(8px, 1.9vw, 14px);
+    color: var(--mainTxt);
+}
+table tbody tr .unavailable{
+    font-size: clamp(8px, 1.9vw, 14px);
+    color: var(--secondaryTxt);
+}
+
+.featuresMobile{
+    display: none;
+    width: 80%;
+    max-width: 500px;
+    margin: 60px auto 0;
+}
+.planSelector{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 20px;
+}
+.planSelector button{
+    color: var(--mainTxt);
+    background: transparent;
+    border: 1px solid var(--primary-Color-active);
+    border-radius: 8px;
+    padding: 1em;
+    cursor: pointer;
+    font-family: verdana, sans-serif;
+    font-size: clamp(8px, 1.8vw, 14px);
+    font-weight: bold;
+}
+.planSelector .selectedPlanButton{
+    background-color: var(--primary-Color);
+}
+.selectedPlan{
+    border: 1px solid var(--primary-Color-active);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+}
+.selectedPlan h3,
+.selectedPlan p{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    text-align: center;
+}
+.selectedPlan h3{
+    margin-bottom: 8px;
+    font-size: clamp(12px, 2.1vw, 18px);
+}
+.selectedPlan p{
+    color: var(--secondaryTxt);
+    font-size: clamp(14px, 2.2vw, 20px);
+    margin-bottom: 18px;
+}
+.selectedPlan ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.selectedPlan li{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    border-top: 1px solid var(--mutedTxt);
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(8px, 2vw, 14px);
+    padding: 10px 5px;
+}
+.selectedPlan li span{
+    text-align: center;
+    height: 12px;
+    margin: auto 0;
+}
+
+.values {
+    background-color: var(--section-Background3);
+    text-align: center;
+    padding: clamp(10px, 8vw, 150px) 0;
+}
+.values .sectionTitle {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: clamp(16px, 3.2vw, 50px);
+}
+.values h2 {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: clamp(12px, 1.7vw, 26px);
+}
+.values h3 {
+    font-family: "Trebuchet MS", sans-serif;
+    color: var(--secondaryTxt);
+    font-weight: normal;
+    font-size: clamp(8px, 1.5vw, 20px);
+    margin: auto;
+    max-width: 85%;
+}
+.valuesGrid{
+    display: flex;
+    justify-content: center; 
+    gap: 15px;
+    
+    margin: clamp(20px, 8vw, 80px) auto;
+    margin-bottom: 0;
+    
+    width: 90%;
+    max-width: 1100px;
+}
+.valueCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-radius: 15px;
+    border: 2px solid var(--mainTxt);
+    padding: clamp(20px, 4vw, 60px) 5px;
+
+    box-shadow: 2px 2px 15px hsla(0, 0%, 100%, 0.02);
+    transition: 0.2s ease;
+}
+.valueCard img{
+    width: 20%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin-bottom: 30px;
+}
+.valueTitle{
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    font-size: clamp(12px, 1.8vw, 30px);
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.valueCard p{
+    color: var(--mainTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: clamp(6px, 1.2vw, 14px);
+    text-align: center;
+    max-width: 90%;
+    line-height: 1.4em;
+}
+
+.trial{
+    background-color: var(--section-Background2);
+    padding: clamp(10px, 8vw, 150px) 0;
+    display: grid;
+    max-width: 1400px;
+    grid-template-columns: 50% 50%;
+    margin: auto;
+    gap: 10px;
+}
+.trial img {
+    width: 90%;
+    margin: auto;
+    object-fit: cover;
+}
+.trialContent{
+    align-content: center;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+.trialContent h3 {
+    font-family: "Georgia", sans-serif;
+    color: var(--secondaryTxt);
+    font-weight: normal;
+    font-size: clamp(10px, 1.5vw, 20px);
+    margin-bottom: 10px;
+}
+.trialContent .sectionTitle {
+    color: var(--mainTxt);
+    font-family: verdana, sans-serif;
+    margin-bottom: 40px;
+    font-size: clamp(16px, 3.2vw, 50px);
+}
+.trialContent p {
+    color: var(--mutedTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    margin-bottom: 40px;
+    font-size: clamp(8px, 1.5vw, 20px);
+}
+.trialContent a {
+    display: inline-block;
+
+    color: var(--mainTxt);
+    background-color: var(--primary-Color);
+
+    padding: 0.8em 2.2em;
+    border: none;
+    border-radius: 15px;
+    
+    font-size: clamp(6px, 1.2vw, 18px);
+    font-family: verdana, sans-serif;
+    font-weight: bold;    
+
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.trialContent a:hover{
+    transform: scale(105%);
+    background-color: var(--primary-Color-hover);
+}
+.trialContent a:active{
+    transform: scale(97%);
+    background-color: var(--primary-Color-active);
+}
+
+.FAQ{
+    background-color: var(--section-Background4);
+    padding: clamp(10px, 8vw, 150px) 0;
+    text-align: center;
+}
+.FAQ .sectionTitle {
+    font-family: "Verdana", sans-serif;
+    color: var(--mainTxt);
+    font-size: clamp(16px, 3.2vw, 50px);
+    margin-bottom: 20px;
+}
+.FAQ h2 {
+    color: var(--secondaryTxt);
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: normal;
+    max-width: 90%;
+    margin: auto;
+    margin-bottom: 60px;
+    font-size: clamp(12px, 1.7vw, 26px);
+}
+.FAQList {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    max-width: 1100px;
+    margin: 0 auto ;
+}
+.FAQ button{
+    color: var(--mainTxt);
+    border: none;
+    border-bottom: 1px solid var(--primary-Color-active);
+    background-color: transparent;
+
+    font-family: verdana;
+    font-size: clamp(6px, 2.6vw, 26px);
+    
+    display: flex;
+    justify-content: space-between;
+    text-align: start;
+    
+    width: 100%;
+    padding: 15px 10px;
+    cursor: pointer;
+}
+.FAQArrow{
+    width: 2%;
+    transform: rotate(0deg);
+    margin: auto 0;
+    transition: 0.5s ease;
+}
+.FAQArrowOpen {
+    transform: rotate(-180deg);
+}
+.FAQAnswer{
+    border-bottom: 1px solid var(--primary-Color-active);
+    color: var(--secondaryTxt);
+    
+    opacity: 0;
+    max-height: 0;
+    padding: 0 10px;
+
+    font-family: "verdana", sans-serif;
+    font-size: clamp(4px, 2vw, 16px);
+    line-height: 1.5;
+
+    text-align: start;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease, padding 0.3s ease;
+}
+.FAQAnswerOpen{
+    max-height: fit-content;
+    opacity: 1;
+    padding: 20px 10px;
+}
+.FAQAnswerClosed{
+    pointer-events: none;
+}
+
+@media (max-width:620px) {
+    .hero{
+        margin-top: 50px;
+    }
+    .plansGrid{
+        grid-template-columns: 1fr;
+        width: 40%;
+        min-width: 200px;
+        gap: 30px;
+    }
+    table{
+        display: none;
+    }
+    .featuresMobile{
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (max-width:700px){
+    .valuesGrid{
+        flex-direction: column;
+        width: 50%;
+        gap: 30px;
+    }
+}
+
+@media (max-width:850px){
+    .hero{
+        grid-template-columns: 1fr;
+    }
+    .hero img{
+        grid-area: 1 / 1;
+        z-index: 1;
+    }
+    .heroContent{
+        background-color: hsla(0, 0%, 0%, 0.6);
+        z-index: 10;
+        grid-area: 1 / 1;
+        text-align: center;
+        align-items: center;
+    }
+
+    .trial{
+        grid-template-columns: 1fr;
+        width: 80%;
+    }
+    .trial img {
+        order: 1;
+        max-width: 80%;
+    }
+    .trialContent {
+        width: 80%;
+        min-width: 240px;
+        margin: auto;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .trial .sectionTitle{
+        margin-bottom: 10px;
+    }
+    .trial p{
+        margin-bottom: 10px;
+    }
+
+    .FAQ h2{
+        margin-bottom: 20px;
+    }
+}
