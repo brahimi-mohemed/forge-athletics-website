@@ -31,7 +31,7 @@ button:not(nav button){
   user-select: none;
 }
 
-a:not(nav a){
+a:not(nav a, footer a){
   user-select: none;
 }
 
