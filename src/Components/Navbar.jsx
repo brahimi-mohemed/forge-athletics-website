@@ -3,8 +3,8 @@ import { useEffect, useRef, useState } from "react"
 
 import styles from "../Styles/Navbar.module.css"
 
-import brandLogo from "../assets/Images/LogoVersion2.webp"
-import menuLogo from "../assets/Images/LogoVersion1.webp"
+import brandLogo from "../assets/Images/LogoVersion1.webp"
+import menuLogo from "../assets/Images/LogoVersion2.webp"
 import menuBtn from "../assets/Icons/menu Btn.svg"
 import arrow from "../assets/Icons/nav arrow.svg"
 
@@ -42,7 +42,7 @@ function Navbar(){
         <>
         <header>
             <nav ref={navRef}>
-                <NavLink to={"/"}><img src={brandLogo} className={styles["brand-logo"]} alt="Forge Athletics home"/></NavLink>
+                <NavLink to={"/"}><img src={menuLogo} className={styles["brand-logo"]} alt="Forge Athletics home"/></NavLink>
                 <div className={styles.navLinks}>
                     <div className={styles.dropdown}>
                         <button
@@ -55,7 +55,7 @@ function Navbar(){
                             aria-haspopup="true"
                         >
                             <span className={styles.dropdownLabel}>Programs</span>
-                            <img src={arrow} className={styles.dropdownArrow} alt=""/>
+                            <img src={arrow} className={styles.dropdownArrow} alt="" loading="lazy"/>
                         </button>
 
                         <div className={`${styles.dropdownMenu} ${programsOpen ? styles.open : ""}`}>
@@ -89,7 +89,7 @@ function Navbar(){
                             aria-haspopup="true"
                         >
                             <span className={styles.dropdownLabel}>About</span>
-                            <img src={arrow} className={styles.dropdownArrow} alt=""/>
+                            <img src={arrow} className={styles.dropdownArrow} alt="" loading="lazy"/>
                         </button>
 
                         <div className={`${styles.dropdownMenu} ${aboutOpen ? styles.open : ""}`}>
@@ -109,7 +109,7 @@ function Navbar(){
 
                 <div className={`${styles["mobile-menu"]} ${isMenuOpen ? styles.open : ""}`}  onClick={handleMenuClick}>
                     <div>
-                        <NavLink to={"/"} onClick={() => setIsMenuOpen(false)}><img src={menuLogo} alt="Forge Athletics home"/></NavLink>
+                        <NavLink to={"/"} onClick={() => setIsMenuOpen(false)}><img src={brandLogo} alt="Forge Athletics home"/></NavLink>
                         <button className={styles["menu-btn"]} onClick={() => setIsMenuOpen(false)}>✕</button>
                     </div>
                     <div className={styles.mobilePrograms}>
@@ -120,7 +120,7 @@ function Navbar(){
                             aria-haspopup="true"
                         >
                             <span>Programs</span>
-                            <img src={arrow} className={styles.mobileProgramsArrow} alt=""/>
+                            <img src={arrow} className={styles.mobileProgramsArrow} alt="" loading="lazy"/>
                         </button>
                         <div className={`${styles.mobileProgramsMenu} ${programsOpen ? styles.open : ""}`}>
                             <NavLink to="/program/open-gym">Open Gym</NavLink>

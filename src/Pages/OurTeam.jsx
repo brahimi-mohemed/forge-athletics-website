@@ -29,25 +29,25 @@ function OurTeam(){
             </div>
             <div className={styles.teamGrid}>
                 <div className={styles.trainerCard}>
-                    <img src={trainer1} alt="Alex Morgan, head coach at Forge Athletics" />
+                    <img src={trainer1} alt="Alex Morgan, head coach at Forge Athletics" loading="lazy" />
                     <p className={styles.trainerName}>Alex Morgan</p>
                     <p className={styles.trainerRole}>Head Coach/Str Specialist</p>
                     <p className={styles.trainerSpec}>Alex focuses on strength development and performance, helping members build a strong foundation and train with purpose.</p>
                 </div>
                 <div className={styles.trainerCard}>
-                    <img src={trainer2} alt="Marcus Reed, performance coach at Forge Athletics"/>
+                    <img src={trainer2} alt="Marcus Reed, performance coach at Forge Athletics" loading="lazy" />
                     <p className={styles.trainerName}>Marcus Reed</p>
                     <p className={styles.trainerRole}>Performance Coach</p>
                     <p className={styles.trainerSpec}>Marcus works with members on conditioning, functional training, and performance, helping them move better and push their limits.</p>
                 </div>
                 <div className={styles.trainerCard}>
-                    <img src={trainer3} alt="Daniel Brooks, nutrition coach at Forge Athletics"/>
+                    <img src={trainer3} alt="Daniel Brooks, nutrition coach at Forge Athletics" loading="lazy" />
                     <p className={styles.trainerName}>Daniel Brooks</p>
                     <p className={styles.trainerRole}>Nutrition Coach</p>
                     <p className={styles.trainerSpec}>Daniel helps members develop practical nutrition habits that support their training, recovery, and long-term progress.</p>
                 </div>
                 <div className={styles.trainerCard}>
-                    <img src={trainer4} alt="Sarah Carter, personal trainer at Forge Athletics"/>
+                    <img src={trainer4} alt="Sarah Carter, personal trainer at Forge Athletics" loading="lazy" />
                     <p className={styles.trainerName}>Sarah Carter</p>
                     <p className={styles.trainerRole}>Personal Trainer</p>
                     <p className={styles.trainerSpec}>Sarah specializes in personalized training, helping members build confidence, improve technique, and stay consistent with their goals.</p>

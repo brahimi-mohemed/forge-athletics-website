@@ -4,8 +4,10 @@
     display: grid;
 }
 .hero img {
-    grid-area: 1 / 1;
     width: 100%;
+    grid-area: 1 / 1;
+    aspect-ratio: 9 / 4;
+    object-position: top;
     object-fit: cover;
     z-index: 1;
 }
@@ -18,14 +20,13 @@
 }
 .heroContent h3{
     color: var(--mainTxt);
-    margin-top: -15vw;
     margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(8px, 2.5vw, 28px);
+    font-size: clamp(16px, 2.5vw, 28px);
 }
 .heroContent h1{
     color: var(--mainTxt);
-    font-size: clamp(14px, 5vw, 50px);
+    font-size: clamp(24px, 5vw, 50px);
     font-family: verdana, sans-serif;
     margin-bottom: clamp(5px, 2vw,25px);
 }
@@ -33,8 +34,9 @@
     color: var(--mainTxt);
     margin-bottom: 20px;
     font-family: 'Trebuchet MS', sans-serif;
-    font-size: clamp(6px, 1.8vw, 32px);
-    width: 70%;
+    font-size: clamp(12px, 1.8vw, 32px);
+    width: 90%;
+    max-width: 900px;
     margin: auto;
 }
 
@@ -47,23 +49,22 @@
 }
 .teamContent h3 {
     color: var(--mainTxt);
-    margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(8px, 2.2vw, 28px);
+    font-size: clamp(12px, 2.2vw, 28px);
 }
 .teamContent .sectionTitle {
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
     margin-bottom: clamp(8px, 2vw, 40px);
-    font-size: clamp(10px, 3vw, 50px);
+    font-size: clamp(22px, 3vw, 50px);
 }
 .teamContent p {
     font-family: "Trebuchet MS", sans-serif;
     color: var(--mainTxt);
-    width: 70%;
-    max-width: 700px;
+    width: 90%;
+    max-width: 900px;
     margin: auto;
-    font-size: clamp(4px, 1.7vw, 18px);
+    font-size: clamp(12px, 1.7vw, 18px);
     line-height: 1.4em;
     margin-bottom: clamp(10px, 3.8vw, 80px);
 }
@@ -97,12 +98,12 @@
     font-weight: bold;
     margin-left: 8px;
     margin-bottom: 5px;
-    font-size: clamp(12px , 2.1vw, 26px);
+    font-size: clamp(20px , 2.1vw, 26px);
 }
 .trainerRole{
     color: var(--primary-Color);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(8px , 1.6vw, 20px);
+    font-size: clamp(16px , 1.6vw, 20px);
     font-weight: 600;
     margin: 0 8px;
     margin-bottom: 10px;
@@ -110,7 +111,7 @@
 .trainerSpec{
     color: var(--section-Background3);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(8px , 1.4vw, 18px);
+    font-size: clamp(12px , 1.4vw, 18px);
     line-height: 1.4em;
     width: 92%;
     margin: 0 auto;
@@ -126,20 +127,21 @@
     color: var(--mainTxt);
     margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(8px, 2.2vw, 28px);
+    font-size: clamp(12px, 2.2vw, 28px);
 }
 .approach .sectionTitle{
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
     margin-bottom: clamp(8px, 2vw, 40px);
-    font-size: clamp(10px, 3vw, 50px);
+    font-size: clamp(22px, 3vw, 50px);
 }
 .approach p{
     font-family: "Trebuchet MS", sans-serif;
     color: var(--mainTxt);
-    width: 70%;
+    width: 90%;
+    max-width: 900px;
     margin: auto;
-    font-size: clamp(4px, 1.7vw, 18px);
+    font-size: clamp(12px, 1.7vw, 18px);
     line-height: 1.4em;
     margin-bottom: clamp(10px, 3.8vw, 80px);
 }
@@ -161,28 +163,31 @@
 .approachItem h4{
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
-    font-size: clamp(10px , 2.5vw, 32px);
+    font-size: clamp(16px , 2.5vw, 32px);
     margin-bottom: clamp(6px, 2vw, 15px) ;
 }
 .approachItem p{
     color: var(--secondaryTxt);
     width: 100%;
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(6px , 2.2vw, 22px);
+    font-size: clamp(12px , 2.2vw, 22px);
     margin: 0;
 }
 
-@media (max-width: 700px){
+@media (max-width: 750px){
     .hero{
         margin-top: 50px;
     }
+    .hero img{
+        aspect-ratio: 6 / 5;
+    }
     .teamGrid{
-        grid-template-columns: 1fr 1fr;
-        width: 85%;
-        gap: 12px;
+        grid-template-columns: 1fr;
+        width: 75%;
+        gap: 60px;
     }
     .trainerCard img {
-        margin-bottom: 5px;
+        margin-bottom: 8px;
     }
     .trainerName{
         margin-bottom: 3px;
@@ -193,7 +198,7 @@
 
     .approachContainer{
         flex-direction: column;
-        width: 65%;
+        width: 85%;
         border: none;
         padding: 0;
         gap: 0;

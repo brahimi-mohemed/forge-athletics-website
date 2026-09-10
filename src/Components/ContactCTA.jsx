@@ -12,7 +12,7 @@ function ContactCTA({ children}){
     return(
         <>
         <section className={styles.contactCTA}>
-            <img src={Map} className={styles.contactCTAMap} alt="Map showing Forge Athletics in Austin, Texas"/>
+            <img src={Map} className={styles.contactCTAMap} alt="Map showing Forge Athletics in Austin, Texas" loading="lazy"/>
             <div className={styles.contactCTAContent}>
                 <h2 className={styles.heading}>Wanna Learn More ? Contact Us</h2>
                 <h3 className={styles.subheading}>Visit Forge Athletics and see why our members keep coming back.</h3>
@@ -20,15 +20,15 @@ function ContactCTA({ children}){
                 <div className={styles.Info}>
                     <div className={styles.gymContact}>
                         <div>
-                            <img src={emailIcon} alt="" />
+                            <img src={emailIcon} alt="" loading="lazy" />
                             <span>hello@forgeathletics.com</span>
                         </div>
                         <div>
-                            <img src={phoneIcon} alt="" />
+                            <img src={phoneIcon} alt="" loading="lazy" />
                             <span>(512) 555-0184</span>
                         </div>
                         <div>
-                            <img src={locationIcon} alt="" />
+                            <img src={locationIcon} alt="" loading="lazy" />
                             <span>                                
                                 <strong>Austin, Texas, USA</strong>
                                 <p>1420 South Congress Avenue,78704</p>

@@ -8,12 +8,31 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 75px;
   overflow-anchor: none;
-  
+  scrollbar-color: var(--primary-Color) var(--section-Background2);
+  text-wrap: pretty;
 }
 
 body{
   background-color: var(--section-Background2);
 
+}
+
+::selection {
+  background: hsla(16, 83%, 60%);
+  color: white;
+}
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+button:not(nav button){
+  user-select: none;
+}
+
+a:not(nav a){
+  user-select: none;
 }
 
 :root{

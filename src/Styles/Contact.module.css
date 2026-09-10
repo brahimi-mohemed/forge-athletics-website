@@ -25,13 +25,13 @@
 }
 .heroContent h3{
     color: var(--mainTxt);
-    font-size: clamp(12px, 1.8vw, 26px);
+    font-size: clamp(16px, 1.8vw, 26px);
     margin-bottom: clamp(5px, 0.5vw, 10px);
     font-family: "Georgia", sans-serif;
 }
 .heroContent h1{
     color: var(--mainTxt);
-    font-size: clamp(16px, 2.9vw, 46px);
+    font-size: clamp(28px, 2.9vw, 46px);
     font-family: Verdana, sans-serif;
     margin-bottom: clamp(5px, 2vw, 30px);
 }
@@ -40,7 +40,7 @@
     color: var(--mainTxt);
     line-height: 150%;
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(8px, 2vw, 22px);
+    font-size: clamp(10px, 2vw, 22px);
 }
 
 .formArea {
@@ -49,13 +49,13 @@
 }
 .formArea .formTitle{
     color: var(--mainTxt);
-    font-size: clamp(16px, 2.9vw, 46px);
+    font-size: clamp(22px, 2.9vw, 46px);
     font-family: Verdana, sans-serif;
     margin-bottom: clamp(5px, 2vw, 30px);
 }
 .formArea p {
     color: var(--mainTxt);
-    font-size: clamp(10px, 2vw, 18px);
+    font-size: clamp(14px, 2vw, 18px);
     font-family: Verdana, sans-serif;
     margin-bottom: clamp(5px, 2vw, 30px);
 }
@@ -70,7 +70,7 @@ form .txtmsg{
 }
 .successMessage h2{
     color: var(--primary-Color);
-    font-size: clamp(18px, 2.5vw, 32px);
+    font-size: clamp(20px, 2.5vw, 32px);
     margin-bottom: 20px;
 }
 .successMessage p{
@@ -100,7 +100,7 @@ form .txtmsg{
     margin-top: 30px;
     padding: 0.8em 2.2em;
     font-family: Verdana, sans-serif;
-    font-size: clamp(10px, 2vw, 20px);
+    font-size: clamp(14px, 2vw, 20px);
     font-weight: bold;
     text-decoration: none;
     transition: 0.2s ease;
@@ -121,8 +121,9 @@ form .txtmsg{
 .inputsArea label {
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
-    font-size: clamp(10px, 1.4vw, 20px);
+    font-size: clamp(16px, 1.4vw, 20px);
     display: flex;
+    min-width: 0;
     gap: 8px;
     flex-direction: column;
     margin-bottom: 12px;
@@ -132,7 +133,7 @@ form .txtmsg{
 }
 .inputsArea input{
     font-family: verdana, sans-serif;
-    font-size: clamp(8px, 1.3vw, 18px);
+    font-size: clamp(14px, 1.3vw, 18px);
     color: var(--mainTxt);
     padding:  8px;
     background-color: transparent;
@@ -152,10 +153,10 @@ form .txtmsg{
     background-color: transparent;
     border: none;
     border-bottom: 2px solid var(--mainTxt);
-    font-size: clamp(8px, 1.3vw, 18px);
+    font-size: clamp(14px, 1.3vw, 18px);
 }
 .inputsArea textarea{
-    font-size: clamp(8px, 1.3vw, 18px);
+    font-size: clamp(14px, 1.3vw, 18px);
     font-family: verdana, sans-serif;
     background-color: transparent;
     border: 1px solid var(--mainTxt);
@@ -166,8 +167,8 @@ form .txtmsg{
 }
 
 .inputsArea .error{
-    outline: 2px solid tomato;
-    border: none;
+    border-radius: 10px;
+    border-bottom: 1px solid red;
 }
 .formArea button{
     color: var(--mainTxt);
@@ -178,7 +179,7 @@ form .txtmsg{
     cursor: pointer;
     
     font-weight: bold;
-    font-size: clamp(10px, 2vw, 20px);
+    font-size: clamp(14px, 2vw, 20px);
     
     border-radius: 15px;
     margin-top: 30px;
@@ -197,6 +198,9 @@ form .txtmsg{
     .inputsArea{
         grid-template-columns: 1fr;
     }
+    .inputsArea .doubleColumn{
+        grid-column: 1 / 2;
+    }
 }
 
 @media (max-width: 850px){
@@ -213,7 +217,7 @@ form .txtmsg{
         align-content: center;
     }
     .heroContent p{
-        width: 75%;
+        width: 90%;
         margin: auto;
     }
     .heroContent img{

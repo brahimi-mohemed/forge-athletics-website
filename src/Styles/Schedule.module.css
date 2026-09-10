@@ -4,8 +4,9 @@
     display: grid;
 }
 .hero img {
-    grid-area: 1 / 1;
     width: 100%;
+    aspect-ratio: 5 / 2;
+    grid-area: 1 / 1;
     object-fit: cover;
     z-index: 1;
 }
@@ -18,14 +19,12 @@
 }
 .heroContent h3{
     color: var(--mainTxt);
-    margin-top: -8vw;
-    margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(8px, 2.5vw, 28px);
+    font-size: clamp(16px, 2.5vw, 28px);
 }
 .heroContent h1{
     color: var(--mainTxt);
-    font-size: clamp(14px, 5vw, 50px);
+    font-size: clamp(28px, 5vw, 50px);
     font-family: verdana, sans-serif;
     margin-bottom: clamp(5px, 2vw,25px);
 }
@@ -33,8 +32,9 @@
     color: var(--mainTxt);
     margin-bottom: 20px;
     font-family: 'Trebuchet MS', sans-serif;
-    font-size: clamp(6px, 2vw, 32px);
-    width: 70%;
+    font-size: clamp(12px, 2vw, 32px);
+    width: 90%;
+    max-width: 900px;
     margin: auto;
 }
 
@@ -47,21 +47,21 @@
     color: var(--mainTxt);
     margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(8px, 2.2vw, 28px);
+    font-size: clamp(12px, 2.2vw, 20px);
 }
 .schedule .sectionTitle{
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
-    margin-bottom: clamp(8px, 2vw, 40px);
-    font-size: clamp(10px, 3vw, 50px);
+    font-size: clamp(22px, 3vw, 50px);
+    margin-bottom: 1.8vw;
 }
 .schedule p{
     font-family: "Trebuchet MS", sans-serif;
     color: var(--mainTxt);
-    width: 70%;
-    max-width: 700px;
+    width: 90%;
+    max-width: 900px;
     margin: auto;
-    font-size: clamp(4px, 1.7vw, 18px);
+    font-size: clamp(12px, 1.7vw, 18px);
     line-height: 1.4em;
     margin-bottom: clamp(10px, 3.8vw, 80px);
 }
@@ -109,7 +109,7 @@
     margin-bottom: 20px;
 
     color: var(--mainTxt);
-    font-size: clamp(10px , 2.4vw, 24px);
+    font-size: clamp(14px , 2.4vw, 24px);
     font-family: Verdana,  sans-serif;
     background: var(--section-Background4);
     border: 1px solid var(--primary-Color);
@@ -131,13 +131,13 @@
 .scheduleMobileClass h4{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(14px , 3.4vw, 30px);
+    font-size: clamp(18px , 3.4vw, 30px);
     margin-bottom: 8px ;
 }
 .scheduleMobileClass span{
-    color: var(--mainTxt);
+    color: var(--secondaryTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(12px , 3.4vw, 30px);
+    font-size: clamp(18px , 3.4vw, 30px);
 }
 
 
@@ -145,6 +145,9 @@
 
     .hero{
         margin-top: 50px;
+    }
+    .hero img{
+        aspect-ratio: 6 / 5;
     }
 
     .scheduleGrid{

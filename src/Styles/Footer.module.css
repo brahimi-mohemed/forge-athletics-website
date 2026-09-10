@@ -44,8 +44,8 @@ footer a {
   gap: 20px;
 }
 .footerSocialsIcons img{
-  width: 20px;
-  max-width: 4vw;
+  width: 8vw;
+  max-width: 25px;
   cursor: pointer;
   transition: 0.2s ease;
 }
@@ -68,18 +68,18 @@ footer a {
 footer h3{
   color: var(--mainTxt);
   font-family: "Trebuchet MS", sans-serif;
-  font-size: clamp(12px, 2vw, 20px);
-  margin-bottom: 20px;
+  font-size: clamp(16px, 2vw, 20px);
+  margin-bottom: 0.8vw;
 }
 .footerLocation h4{
   color: var(--secondaryTxt);
   font-family: "Trebuchet MS", sans-serif;
-  font-size: clamp(10px, 1.5vw, 16px);
+  font-size: clamp(12px, 1.5vw, 16px);
 }
 .footerLocation p{
   color: var(--mutedTxt);
   font-family: "Trebuchet MS", sans-serif;
-  font-size: clamp(8px, 1.3vw, 14px);
+  font-size: clamp(12px, 1.3vw, 14px);
   line-height: 1.5em;
 }
 
@@ -94,7 +94,7 @@ footer h3{
 .footerLinks a{
   color: var(--secondaryTxt);
   font-family: "Trebuchet MS", sans-serif;
-  font-size: clamp(8px, 1.5vw, 16px);
+  font-size: clamp(12px, 1.5vw, 16px);
   transition: 0.2s ease;
 }
 
@@ -125,7 +125,7 @@ footer h3{
   display: flex;
   flex-direction: column;
   gap: 5px;
-  font-size: clamp(6px, 2.6vw, 14px);
+  font-size: clamp(12px, 2.6vw, 14px);
   font-family: Georgia;
   border-top: 1px solid var(--mutedTxt);
 
@@ -138,6 +138,6 @@ footer h3{
     margin: auto;
   }
   .footerLogo{
-    width: 30%;
+    width: 50%;
   }
 }

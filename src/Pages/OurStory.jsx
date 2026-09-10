@@ -26,12 +26,12 @@ function OurStory(){
         </section>
 
         <section className={styles.origin}>
-            <img src={origin} alt="Athlete training at Forge Athletics" />
+            <img src={origin} alt="Athlete training at Forge Athletics" loading="lazy" />
             <div className={styles.originContent}>
                 <h3>THE BEGINNING</h3>
                 <h2 className={styles.sectionTitle}>a better way to train</h2>
-                <p>Forge started with a simple idea: create a training environment where great equipment, expert coaching, and a strong community come together.</p>
-                <p>What began as a small space for people who were serious about training grew into a place designed for anyone committed to becoming stronger, healthier, and more capable.</p>
+                <p>- Forge started with a simple idea: create a training environment where great equipment, expert coaching, and a strong community come together.</p>
+                <p>- What began as a small space for people who were serious about training grew into a place designed for anyone committed to becoming stronger, healthier, and more capable.</p>
             </div>
         </section>
 
@@ -41,19 +41,19 @@ function OurStory(){
             <p>Today, Forge brings training, coaching, and community together under one roof—giving members everything they need to keep moving forward.</p>
             <div className={styles.presentStats}>
                 <div className={styles.presentStat}>
-                    <img src={building} alt="" />
+                    <img src={building} alt="" loading="lazy" />
                     <span>5,000+ SQ FT SPACE</span>
                 </div>
                 <div className={styles.presentStat}>
-                    <img src={trainer} alt="" />
+                    <img src={trainer} alt="" loading="lazy" />
                     <span>20+ COACHES & TRAINERS</span>
                 </div>
                 <div className={styles.presentStat}>
-                    <img src={members} alt="" />
+                    <img src={members} alt="" loading="lazy" />
                     <span>500+ ACTIVE MEMBERS</span>
                 </div>
                 <div className={styles.presentStat}>
-                    <img src={calender} alt="" />
+                    <img src={calender} alt="" loading="lazy" />
                     <span>7 DAYS A WEEK</span>
                 </div>
             </div>

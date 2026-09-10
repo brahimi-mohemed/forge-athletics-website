@@ -129,7 +129,7 @@ const faqs = [
         <section className={styles.plans} id="plans">
             <h3>MEMBERSHIP OPTIONS</h3>
             <h2 className={styles.sectionTitle}>Choose Your Way to Train</h2>
-            <h2>Whether you're training independently or looking for more guidance, there's a Forge membership built around the way you want to train.</h2>
+            <p>Whether you're training independently or looking for more guidance, there's a Forge membership built around the way you want to train.</p>
             <div className={styles.plansGrid}>
                 <div className={styles.plan}>
                     <h4>FOUNDATION</h4>
@@ -172,7 +172,7 @@ const faqs = [
         <section className={styles.features}>
             <h3>COMPARE YOUR OPTIONS</h3>
             <h2 className={styles.sectionTitle}>What's Included</h2>
-            <h2>Every Forge membership gives you access to the essentials. Compare the plans below to find the level of support and access that's right for you.</h2>
+            <p>Every Forge membership gives you access to the essentials. Compare the plans below to find the level of support and access that's right for you.</p>
             <table>
                 <thead>
                     <tr>
@@ -299,30 +299,30 @@ const faqs = [
         </section>
 
         <section className={styles.values}>
-            <h2 className={styles.sectionTitle}>THE FORGE EXPERIENCE</h2>
+            <h3 className={styles.sectionTitle}>THE FORGE EXPERIENCE</h3>
             <h2>More Than Just a Gym</h2>
-            <h3>The right environment can make all the difference. Forge gives you the space, support, and community to keep moving forward.</h3>
+            <p>The right environment can make all the difference. Forge gives you the space, support, and community to keep moving forward.</p>
             <div className={styles.valuesGrid}>
                 <div className={styles.valueCard}>
-                    <img src={value1} alt="" />
-                    <h4 className={styles.valueTitle}>Train Without Limits</h4>
+                    <img src={value1} alt="" loading="lazy" />
+                    <h4>Train Without Limits</h4>
                     <p>Access a complete training environment with the equipment, space, and flexibility to train your way.</p>
                 </div>
                 <div className={styles.valueCard}>
-                    <img src={value2} alt="" />
-                    <h4 className={styles.valueTitle}>Recover & Reset</h4>
+                    <img src={value2} alt="" loading="lazy" />
+                    <h4>Recover & Reset</h4>
                     <p>Take care of the work between workouts with dedicated recovery spaces designed to help you recharge.</p>
                 </div>
                 <div className={styles.valueCard}>
-                    <img src={value3} alt="" />
-                    <h4 className={styles.valueTitle}>Stay Connected</h4>
+                    <img src={value3} alt="" loading="lazy" />
+                    <h4>Stay Connected</h4>
                     <p>From group classes to member events, find a community that makes showing up something you actually look forward to.</p>
                 </div>
             </div>
         </section>
 
         <section className={styles.trial}>
-            <img src={trialPic} alt="Athlete beginning a training session" />
+            <img src={trialPic} alt="Athlete beginning a training session" loading="lazy" />
             <div className={styles.trialContent}>
                 <h3>MEMBERSHIP OPTIONS</h3>
                 <h2 className={styles.sectionTitle}>Choose Your Way to Train</h2>
@@ -333,7 +333,7 @@ const faqs = [
 
         <section className={styles.FAQ}>
             <h2 className={styles.sectionTitle}>MEMBERSHIP FAQ</h2>
-            <h2>Everything you need to know before joining Forge.</h2>
+            <p>Everything you need to know before joining Forge.</p>
             <div className={styles.FAQList}>
                 {faqs.map((faq, index) => {
                     const isOpen = openIndex === index
@@ -350,6 +350,7 @@ const faqs = [
                                     src={FAQArrow}
                                     alt=""
                                     className={`${styles.FAQArrow} ${isOpen ? styles.FAQArrowOpen : ""}`}
+                                    loading="lazy"
                                 />
                             </button>
                             <div

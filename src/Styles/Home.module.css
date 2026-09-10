@@ -5,40 +5,40 @@
 }
 
 .heroContent{
+    margin: auto;
     grid-area: 1 / 1;
     z-index: 10;
     text-align: center;
 }
 .heroPic{
     width: 100%;
-    max-height: calc(100vh - 75px);
+    aspect-ratio: 5 / 2;
     grid-area: 1 / 1;
     object-fit: cover;
     z-index: 1;
 }
 .heroTitle{
     color: var(--mainTxt);
-    font-size: clamp(20px, 7vw, 90px);
+    font-size: clamp(40px, 9vw, 90px);
     font-family: verdana, sans-serif;
-    margin-bottom: 15px;
+    margin-bottom: 2.4vw;
 }
 .heroAddress{
     color: var(--mainTxt);
-    margin-top: 12vw;
     margin-bottom: 5px;
     font-family: Georgia, sans-serif;
-    font-size: clamp(12px, 2.5vw, 40px);
+    font-size: clamp(20px, 3vw, 40px);
 }
 .heroText{
     color: var(--mainTxt);
-    margin-bottom: 20px;
+    margin-bottom: 4vw;
     font-family: 'Trebuchet MS', sans-serif;
-    font-size: clamp(14px, 3vw, 46px);
+    font-size: clamp(20px, 3.4vw, 46px);
 }
 
 .CTAbtn{
     display: inline-block;
-    font-size: clamp(6px, 1.4vw, 18px);
+    font-size: clamp(14px, 1.4vw, 18px);
     font-family: verdana, sans-serif;
     font-weight: bold;
 
@@ -63,7 +63,7 @@
 }
 
 .stats{
-    height: clamp(20px, 6vw, 80px);
+    height: clamp(30px, 6vw, 80px);
     background-color: var(--primary-Color);
     display: flex;
     justify-content: space-evenly;
@@ -71,8 +71,9 @@
 .statsValue{
     display: flex;
     align-items: center;
-    gap: 5px;
-    font-size: clamp(4px, 1.5vw, 20px);
+    gap: 0.5vw;
+    font-size: clamp(7px, 1.5vw, 20px);
+    font-weight: bold;
 }
 .statsValue span{
     color: var(--mainTxt);
@@ -80,7 +81,7 @@
     font-weight: bold;
 }
 .statsValue img{
-    height: 1.6em;
+    height: 1.5em;
 }
 
 .services{
@@ -91,13 +92,13 @@
 .heading{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(16px, 3.4vw, 46px);
+    font-size: clamp(20px, 4vw, 56px);
     margin-bottom: clamp(5px, 1vw, 20px);
 }
 .subheading{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(10px, 2vw, 26px);
+    font-size: clamp(14px, 2.2vw, 34px);
 }
 .servicesGrid{
     margin: clamp(20px, 8vw, 80px) auto;
@@ -133,7 +134,7 @@
     z-index: 10;
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(12px, 1.8vw, 24px);
+    font-size: clamp(16px, 2vw, 24px);
     font-weight: bold;
     text-align: center;
     align-self: center;
@@ -148,12 +149,13 @@
     color: var(--mainTxt);
 
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(8px, 1.2vw, 18px);
+    font-size: clamp(12px, 1.5vw, 18px);
     text-align: center;
 
     margin: 0 auto;
     margin-top: 15px;
-    max-width: 60%;
+    width: 90%;
+    max-width: 900px;
 }
 .valuesGrid{
     display: flex;
@@ -182,20 +184,20 @@
     width: 20%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
-    margin-bottom: 30px;
+    margin-bottom: 1.5vw;
 }
 .valueTitle{
     color: var(--mainTxt);
     font-family: verdana, sans-serif;
-    font-size: clamp(12px, 1.8vw, 30px);
+    font-size: clamp(16px, 1.8vw, 30px);
     font-weight: bold;
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 1vw;
 }
 .valueCard p{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(6px, 1.2vw, 14px);
+    font-size: clamp(12px, 1.2vw, 14px);
     line-height: 1.4em;
     text-align: center;
     max-width: 90%;
@@ -229,12 +231,12 @@
     width: 10%;
     object-fit: cover;
     align-self: flex-start;
-    margin-bottom: 30px;
+    margin-bottom: 2.8vw;
 }
 .testimonialCard p{
     color: var(--section-Background1);
     font-family: "verdana", sans-serif;
-    font-size: clamp(10px, 1.2vw, 16px);
+    font-size: clamp(14px, 1.2vw, 16px);
     text-align: start;
     width: 95%;
     line-height: 1.4em;
@@ -242,7 +244,7 @@
 .testimonialCard h4{
     color: var(--section-Background1);
     font-family: verdana, sans-serif;
-    font-size: clamp(12px, 1.5vw, 18px);
+    font-size: clamp(16px, 1.5vw, 18px);
     font-weight: bold;
     align-self: flex-start;
     width: 95%;
@@ -268,6 +270,9 @@
 }
 
 @media (max-width: 700px){
+    .heroPic{
+        aspect-ratio: 1;
+    }
     .servicesGrid{
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -277,7 +282,7 @@
 
     .valuesGrid{
         flex-direction: column;
-        width: 50%;
+        width: 70%;
         gap: 30px;
     }
     .testimonialsGrid{
@@ -301,7 +306,7 @@
 
     .testimonialsGrid{
         grid-template-columns: 1fr;
-        width: 50%;
+        width: 80%;
     }
 
     .MembershipCTA{

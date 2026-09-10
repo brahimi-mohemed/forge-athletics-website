@@ -8,7 +8,7 @@ function FinalCTA(props){
     return(
         <>
         <section className={styles.finalCTA}>
-            <img src={CTAPic} alt="Athlete training at Forge Athletics"/>
+            <img src={CTAPic} alt="Athlete training at Forge Athletics" loading="lazy"/>
             <div className={styles.CTAContent}>
                 <h2 className={styles.primaryTitle}>READY WHEN YOU ARE</h2>
                 <h2>Start Building Something Stronger</h2>

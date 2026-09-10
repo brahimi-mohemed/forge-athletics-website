@@ -2,7 +2,7 @@ import { Link }from "react-router-dom"
 
 import styles from "../Styles/Footer.module.css"
 
-import FooterLogo from "../assets/Images/LogoVersion2.webp"
+import FooterLogo from "../assets/Images/LogoVersion1.webp"
 import facebookIcon from "../assets/Icons/Facebook.svg"
 import instagramIcon from "../assets/Icons/Instagram.svg"
 import tiktokIcon from "../assets/Icons/Tiktok.svg"
@@ -14,17 +14,17 @@ function Footer(){
             <div className={styles.footerInfo}>
                 <div className={styles.footerSocials}>
                     <Link className={styles.footerLogo} to={"/"}>
-                        <img  src={FooterLogo} alt="Forge Athletics"/>
+                        <img  src={FooterLogo} alt="Forge Athletics" loading="lazy"/>
                     </Link>
                     <div className={styles.footerSocialsIcons}>
                         <Link>
-                            <img src={facebookIcon} alt="Facebook account"/>
+                            <img src={facebookIcon} alt="Facebook account" loading="lazy"/>
                         </Link>
                         <Link>
-                            <img src={instagramIcon} alt="Instagram account"/>
+                            <img src={instagramIcon} alt="Instagram account" loading="lazy"/>
                         </Link>
                         <Link>
-                            <img src={tiktokIcon} alt="TikTok account"/>
+                            <img src={tiktokIcon} alt="TikTok account" loading="lazy"/>
                         </Link>
                     </div>
                 </div>

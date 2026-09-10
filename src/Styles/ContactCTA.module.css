@@ -23,13 +23,14 @@
 .heading{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(12px, 3.4vw, 46px);
+    font-size: clamp(16px, 3.4vw, 46px);
     margin-bottom: clamp(5px, 1vw, 20px);
 }
 .subheading{
     color: var(--mainTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(6px, 2vw, 26px);
+    margin-bottom: clamp(5px, 1vw, 20px);
+    font-size: clamp(10px, 2vw, 26px);
 }
 .Info{
     margin-top: clamp(5px, 1.2vw, 20px);
@@ -39,7 +40,7 @@
 }
 .contactCTA a{
     display: inline-block;
-    font-size: clamp(4px, 1.4vw, 18px);
+    font-size: clamp(8px, 1.4vw, 18px);
     font-family: verdana, sans-serif;
     font-weight: bold;
 
@@ -85,18 +86,18 @@
 .gymContact div span{
     color: var(--secondaryTxt);
     font-family: "Trebuchet MS", sans-serif;
-    font-size: clamp(6px, 1.2vw, 14px);
+    font-size: clamp(8px, 1.2vw, 14px);
 }
 .gymHours{
     display: flex;
     flex-direction: column;
     gap: 10px;
-    padding: 15px;
+    padding: 2vw;
     max-width: 300px;
 }
 .gymHours h4{
     color: var(--mainTxt);
-    font-size: clamp(8px, 1.6vw, 18px);
+    font-size: clamp(10px, 1.6vw, 18px);
     font-family: "Trebuchet MS", sans-serif;
     font-weight: bold;
 }
@@ -104,7 +105,7 @@
     display: flex;
     justify-content: space-between;
     gap: 10px;
-    font-size: clamp(4px, 1.2vw, 16px);
+    font-size: clamp(8px, 1.2vw, 16px);
     font-family: "Trebuchet MS", sans-serif;
     color: var(--secondaryTxt);
 }
@@ -115,13 +116,13 @@
         flex-direction: column;
     }
     .contactCTAContent{
-        width: 75%;
+        width: 90%;
         margin: auto;
     }
     .contactCTAMap{
         order: 2;
         margin-top: 10px;
-        width: 60%;
+        width: 75%;
     }
     .gymHours{
         gap: 5px;
